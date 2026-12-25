@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lunyx",
+  "version": "${version}",
+  "name": "Lunyx",
+  "description": "Minecraft 26.2 PvP client",
+  "authors": ["Lunyx"],
+  "license": "All Rights Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.lunyx.client.LunyxClient"]
+  },
+  "mixins": ["lunyx.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
